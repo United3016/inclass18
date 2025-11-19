@@ -1,0 +1,21 @@
+Commit History - Quiz App Project
+
+Assigned: Today Started: 6:15 PM Finished: 7:13 PM Due: 7:30 PM
+
+Commit 1 (6:20 PM): - Created Flutter project structure (quiz_app) -
+Initialized pubspec.yaml and added dependencies
+
+Commit 2 (6:32 PM): - Added Question model (question.dart) - Implemented
+basic class and JSON factory
+
+Commit 3 (6:45 PM): - Implemented API service (api_service.dart) -
+Connected Open Trivia DB API
+
+Commit 4 (6:55 PM): - Created quiz UI screen (quiz_screen.dart) - Added
+question fetching, option buttons, feedback system
+
+Commit 5 (7:05 PM): - Completed main.dart and app theme setup -
+Integrated navigation to quiz screen
+
+Commit 6 (7:13 PM): - Debugged and tested entire app - Finalized project
+for submission
